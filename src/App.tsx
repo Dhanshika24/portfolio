@@ -2,16 +2,20 @@ import Hero from "./components/Hero";
 import About from "./components/About";
 import Skills from "./components/skills";
 import Projects from "./components/Projects";
+import Education from "./components/Education";
 import Contact from "./components/Contact";
+import Footer from "./components/Footer";
 
 function App() {
   return (
-    <div>
+    <div className="pt-20">
       <Hero />
       <About />
       <Skills />
       <Projects />
+      <Education />
       <Contact />
+      <Footer />
     </div>
   );
 }
